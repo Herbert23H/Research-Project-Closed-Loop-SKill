@@ -2,6 +2,8 @@
 
 Use this for product, engineering, analytics, and operations projects that span teams, systems, or sessions. Match the amount of process to the decision and the impact. Use the team's existing tickets, briefs, design docs, dashboards, and runbooks as the sources of record.
 
+For role-specific failure modes and acceptance checks, use the matching section of [business scenarios](business-scenarios.md). Pick by deliverable. A task that spans roles only needs the sections that change its checks.
+
 ## Define the outcome and ownership
 
 - Identify the affected users or internal teams, their current problem, the requested deliverable, scope and exclusions, and any committed dates. Name one accountable owner for each deliverable and identify who can accept it or decide a tradeoff. Mark unconfirmed owners, dates, and decisions as pending.

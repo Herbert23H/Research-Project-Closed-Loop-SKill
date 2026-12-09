@@ -29,6 +29,14 @@
 - [科研流程](research-agent-project/references/research-workflow.md)保留原有项目管理流程与科研证据规范。
 - [企业流程](research-agent-project/references/business-workflow.md)补充责任人与依赖、指标口径、需求变更、验收、上线和交接。
 
+### 多轮修订与岗位验收
+
+可以一次提交全部批注。Skill 会记录每条反馈的目标、修改和验收方式，再按依赖和验证成本分批执行。下一轮新增需求时，会保留仍然有效的验收结果，并复查受新修改影响的部分。 [多轮修订流程](research-agent-project/references/iterative-revision.md)
+
+已有邮件或课件需要局部改字时，可以说“使用 `$research-agent-project` 的企业模式，按批注修改这版邮件。以已确认的草稿为基线，保留正文标题的字体、字号、字重和行距，复查移动端预览。” [保格式编辑](research-agent-project/references/format-preserving-edits.md)
+
+企业模式按交付物选择核验指引，覆盖产品、开发、研发、测试、数据、搜索／广告／推荐、市场和运营。科研与混合模式也可按需使用多轮修订流程。 [岗位场景](research-agent-project/references/business-scenarios.md) · [调研与设计依据](EVIDENCE.zh-CN.md)
+
 ## 设计来源与边界
 
 灵感来自[小红书讨论](https://www.xiaohongshu.com/explore/6ae02948000000001601aa54)和用户提供的评论摘要，重点是持久化需求、模块职责和跨会话交接。原帖评论未被完整核读；不将评论中的固定上下文百分比、模型路由推测或强制每步审批视为事实或通用要求。科研证据和复现记录是针对本 Skill 用途的扩展。参考了本地 `ccf-pipeline-orchestrator` 的证据门槛和连续性思路；本 Skill 可独立使用。
