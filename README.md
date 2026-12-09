@@ -1,4 +1,4 @@
-# Research Agent Project
+# Research Agent Project Manager SKill
 
 面向 Codex 等支持 `SKILL.md` 的 Agent 的科研项目管理 Skill。它帮助长期项目追踪需求、架构边界、实验与证据，并在跨会话交接时恢复工作状态。
 
