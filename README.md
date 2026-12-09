@@ -1,5 +1,7 @@
 # Project Closed-Loop Manager SKill for Research Agent 
 
+![Project Closed-Loop Manager：从初稿、批注和修订到可验收交付](./assets/closed-loop-poster.jpg)
+
 面向 Codex 等支持 `SKILL.md` 的 Agent 的科研项目管理 Skill。它帮助长期项目追踪需求、架构边界、实验与证据，并在跨会话交接时恢复工作状态。
 
 同一个安装包也支持企业项目管理，适用于产品、工程、数据分析、运营和跨团队交付。科研、企业和混合模式按项目选择。
