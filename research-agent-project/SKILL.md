@@ -1,29 +1,22 @@
 ---
 name: research-agent-project
-description: Manage continuity, requirements, architecture and evidence for multi-session research projects worked on by Codex or other agents. Use when coordinating a research project, recovering context, tracking changing requirements, experiments, handoffs or validating a research deliverable across stages. Do not impose a project management process on an isolated question or small edit.
+description: Manage multi-stage research and company projects with Codex or other agents. Select a research, business, or mixed workflow to track requirements, dependencies, decisions, evidence, delivery, and handoffs. Use for 科研项目管理、企业项目管理、跨团队交付、需求变更、验收和跨会话交接. Skip isolated questions and small edits.
 ---
 
-# Research Agent Project
+# Project Closed-Loop Manager
 
-Keep the research objective, decisions, implementation, experiments and evidence connected across sessions. Adapt the amount of management to the task; deliver the user's requested work, not just a plan or documents. Obey the user's scope and the host's tool, delegation and approval rules.
+Choose the workflow for the current project or requested outcome. An explicit choice in the user's request or project instructions takes priority over inference. If the choice is unclear, start with the shared workflow below. Ask only if the choice would change a consequential next action. Reassess when the project or deliverable changes.
 
-## Establish current truth
+| Mode | When to use it | Load |
+| --- | --- | --- |
+| Research | Studies, baseline reproduction, experiments, and support for scientific claims | [Research workflow](references/research-workflow.md) |
+| Business | Product, engineering, analytics, operations, or cross-team delivery with a business outcome | [Business workflow](references/business-workflow.md) |
+| Mixed | Both a scientific result and a business deliverable are in scope, such as validating a model and preparing it for production | Load both. Track scientific validity and delivery acceptance separately, with one shared project record. |
 
-1. Identify the immediate outcome, scope, constraints, acceptance criteria and available project root. Inspect the existing instructions, project records, code, configurations and relevant results before proposing changes. Reuse the project's existing record locations and conventions; do not create a parallel source of truth. Current user corrections take precedence over stale notes; investigate conflicts with actual artifacts.
-2. For sustained work, maintain a concise project record in an existing suitable location or a task-owned `research-project/` folder. Use [project-record.md](references/project-record.md) for a scalable structure. Record only what is needed to resume and verify: objective, requirements, decisions, architecture boundaries, active work, evidence, unresolved issues and next action. A small task may need no new file.
-3. Record material requirement changes and their affected design, implementation, tests and conclusions. Give significant requirements stable identifiers when tracing prevents omissions. An unverified document is a claim, not proof of code behavior. Do not invent decisions or fill scientific gaps as facts.
+For a single mode, load only its linked workflow. Within that workflow, open additional references only when called for by the task. A project can record its preferred mode in its existing project instructions or brief. The same installed skill can serve projects that use different modes.
 
-## Execute and verify
+## Shared workflow
 
-- For a change with material cross-module effects, map responsibilities, interfaces, data flow, invariants and affected downstream artifacts before implementation. Keep design proportional and revise it as evidence changes. Use [research-evidence.md](references/research-evidence.md) when planning or interpreting experiments.
-- Break work into coherent outcomes with dependencies and observable acceptance checks. Proceed with authorized independent work while a real blocker is unresolved. Do not pause after every step or ask about routine implementation choices.
-- Match verification to the risk: inspect actual outputs, run meaningful targeted checks, and trace important requirements through implementation and evidence. Record what ran, result, artifact/version and limitations. Failed or unrun checks stay visible; a successful command alone does not establish scientific validity.
-- Update the canonical record when a decision changes, a result is obtained, a handoff is needed or the task ends. Do not create a diary entry for every action. If documentation and implementation disagree, investigate and fix the appropriate one; don't automatically overwrite either.
-- Use independent review or another agent only when it adds value and is available and authorized. Give a reviewer the task, evidence and constraints without supplying a desired verdict. Integrate findings and resolve material issues. No model choice, arbitrary context percentage or universal peer-review gate guarantees correctness.
-
-## Resume and hand off
-
-Before a long session ends, context is compacted, or work changes hands, update the project record with the objective, active constraints, artifact paths and versions, completed and pending work, validation results, unresolved risks and exact next action. On resumption, inspect the record and affected artifacts; reconcile changed state before rerunning experiments or side effects. Do not assume compaction preserves every requirement or that a handoff record reflects current reality.
-
-Report the requested result first, then material evidence, limitations and next action. Separate proposed work, completed work and verified results; never imply an experiment ran or a scientific claim was established without evidence.
-
+1. Establish the requested outcome, current scope, source records, acceptance criteria, and actual artifact state. Reuse the project's existing files and tools. Treat current user decisions as authoritative for scope and verify artifact claims against evidence.
+2. Break substantial work into outcomes with owners, dependencies, and observable checks. Record material changes and trace them to affected interfaces, deliverables, validation, and prior conclusions. Follow the user's scope and the host's access and approval rules.
+3. Keep a short decision and progress record when needed for continuity. Record what was proposed, completed, and verified, plus outstanding dependencies, evidence links, and the exact next action. On resumption, reconcile these records with current artifacts before replaying actions.
